@@ -21,12 +21,8 @@
 
 ## 📂 Projetos em Destaque
 - **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**  
-  Sistema de gerenciamento de bens.
-  
-- **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**
-
-  Sistema de gerenciamento de bens.
-  Projeto final do curso Desenvolvedor Full Stack – +praTI / Codifica Edu – (2026)
+  Sistema de gerenciamento de bens.  
+  Projeto final do curso Desenvolvedor Full Stack – +praTI / Codifica Edu – (2026)  
   
 - **[IFSalas](https://github.com/alex-lemos/ifsalas)**  
   Sistema acadêmico para gestão de salas e horários.   
