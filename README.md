@@ -20,6 +20,9 @@
 ---
 
 ## 📂 Projetos em Destaque
+- **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**  
+  Sistema de gerenciamento de bens.
+  
 - **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**
 
   Sistema de gerenciamento de bens.
