@@ -24,8 +24,9 @@
   Sistema de gerenciamento de bens.  
   Projeto final do curso Desenvolvedor Full Stack – +praTI / Codifica Edu – (2026)  
   
-- **[IFSalas](https://github.com/alex-lemos/ifsalas)**  
+- **[IFSalas](https://github.com/alex-lemos/ifsul-projeto-ifsalas-semestre4)**  
   Sistema acadêmico para gestão de salas e horários.
+  Projeto das cadeiras de Desenvolvimento Back-End e Front-End 2 - 4º semestre TSI - (2026)
   
 ## 🌐 Onde me encontrar
 - [LinkedIn](https://www.linkedin.com/in/alex-lemos)   
