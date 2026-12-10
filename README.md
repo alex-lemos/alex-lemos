@@ -30,7 +30,3 @@
   
 ## 🌐 Onde me encontrar
 - [LinkedIn](https://www.linkedin.com/in/alex-lemos)
-
-![GitHub followers](https://img.shields.io/github/followers/alex-lemos?style=for-the-badge)
-
-![GitHub stars](https://img.shields.io/github/stars/alex-lemos?style=for-the-badge)
