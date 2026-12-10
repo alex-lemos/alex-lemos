@@ -2,7 +2,9 @@
 🎓 **TSI 5|6 - Curso Superior de Tecnologia em Sistemas para Internet** – IFSul Campus Pelotas  
   
 📚 Cursos complementares  
-└─ **Desenvolvedor Full Stack** – +praTI / Codifica Edu – (2026)
+└─ **Desenvolvedor Full Stack** – +praTI / Codifica Edu – (2026)  
+📚 Cursos complementares
+↳ **Desenvolvedor Full Stack** – +praTI / Codifica Edu (2026)
 
 ## 🛠️ Tecnologias
 <p>
