@@ -3,9 +3,7 @@
   
 📚 Cursos complementares  
 - **Desenvolvedor Full Stack** – +praTI / Codifica Edu – (2026)
-
---
-
+  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" hspace="10"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50" hspace="10"/>
@@ -19,9 +17,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50" hspace="10"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50" hspace="10"/>
 </p>
-
----
-
+  
 ## 📂 Projetos em Destaque
 - **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**  
   Sistema de gerenciamento de bens.  
@@ -29,9 +25,7 @@
   
 - **[IFSalas](https://github.com/alex-lemos/ifsalas)**  
   Sistema acadêmico para gestão de salas e horários.   
-
----
-
+  
 ## 🌐 Onde me encontrar
 - [LinkedIn](https://www.linkedin.com/in/alex-lemos)   
 
