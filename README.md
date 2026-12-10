@@ -4,7 +4,6 @@
 📚 Cursos complementares  
 - **Desenvolvedor Full Stack** – +praTI / Codifica Edu – (2026)
 
----
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" hspace="10"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50" hspace="10"/>
@@ -17,8 +16,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50" hspace="10"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50" hspace="10"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50" hspace="10"/>
-</p>  
----
+</p>
 
 ## 📂 Projetos em Destaque
 - **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**  
