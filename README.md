@@ -1,7 +1,7 @@
 # 👩🏻‍💻 Alex Lemos
-🎓 Estudante do **Curso Superior de Tecnologia em Sistemas para Internet (CSTSI)** – IFSul Campus Pelotas  
-📚 Atualmente no **4º semestre**  
-💻 Focado em **Desenvolvimento Web** (Front-End, Back-End & Banco de Dados) 
+🎓 **TSI 5|6 - Curso Superior de Tecnologia em Sistemas para Internet** – IFSul Campus Pelotas  
+📚 Cursos complementares
+  **Desenvolvedor Full Stack** – +praTI / Codifica Edu – (2026)
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" hspace="10"/>
@@ -19,15 +19,11 @@
 
 ---
 
-## 🚀 Tecnologias & Ferramentas
-- **Front-End:** HTML, CSS, JavaScript, React  
-- **Back-End:** PHP, Laravel  
-- **Banco de Dados:** MySQL, PostgreSQL 
-- **Outros:** Git, GitHub, Docker
-
----
-
 ## 📂 Projetos em Destaque
+- **[GestBens](https://github.com/alex-lemos/mais-prati-projeto-final-gestbens-front)**
+  Sistema de gerenciamento de bens.
+  Projeto final do curso Desenvolvedor Full Stack – +praTI / Codifica Edu – (2026)
+  
 - **[IFSalas](https://github.com/alex-lemos/ifsalas)**  
   Sistema acadêmico para gestão de salas e horários.   
 
